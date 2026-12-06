@@ -2,6 +2,8 @@
 
 <img src="./assets/winter-header.gif" width="100%" alt="Harshit Chaturvedi — Data Science | Full-Stack | GenAI (animated winter study and snowman header)" />
 
+# Harshit Chaturvedi
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI+Agents%2C+RAG+Pipelines+%26+Full-Stack+Apps;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangChain+%E2%80%A2+Vue.js+%E2%80%A2+Node.js;Seeking+Full-Stack+%2F+ML+%2F+GenAI+Internships+(Remote+%2F+Bangalore)" alt="Harshit Chaturvedi — Building AI Agents, RAG Pipelines, and Full-Stack Apps" />
 </a>
