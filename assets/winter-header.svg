@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Harshit Chaturvedi — Data Science | Full-Stack | GenAI">
+  <title>Harshit Chaturvedi — Data Science | Full-Stack | GenAI</title>
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071324" />
+      <stop offset="45%" stop-color="#0F294A" />
+      <stop offset="80%" stop-color="#1E4B7A" />
+      <stop offset="100%" stop-color="#7AB8E8" />
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#BAE6FD" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0F294A" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="auroraGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#67E8F9" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#A5F3FC" stop-opacity="0.28" />
+      <stop offset="85%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="mtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F" />
+      <stop offset="100%" stop-color="#112540" />
+    </linearGradient>
+
+    <linearGradient id="mtnMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#274C77" />
+      <stop offset="100%" stop-color="#163252" />
+    </linearGradient>
+
+    <linearGradient id="mtnFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="45%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14" ry="14" />
+    </clipPath>
+
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 52px;
+        font-weight: 700;
+        fill: #F8FAFC;
+        letter-spacing: -0.5px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        fill: #BAE6FD;
+        letter-spacing: 2px;
+      }
+      .aurora {
+        animation: auroraShift 12s ease-in-out infinite alternate;
+        transform-origin: center;
+      }
+      .flake-slow {
+        animation: snowFallSlow 11s linear infinite;
+      }
+      .flake-med {
+        animation: snowFallMed 7.5s linear infinite;
+      }
+      .flake-fast {
+        animation: snowFallFast 5.5s linear infinite;
+      }
+      .d1 { animation-delay: -1s; }
+      .d2 { animation-delay: -2.5s; }
+      .d3 { animation-delay: -4s; }
+      .d4 { animation-delay: -5.5s; }
+      .d5 { animation-delay: -7s; }
+      .d6 { animation-delay: -8.5s; }
+
+      @keyframes auroraShift {
+        0% { transform: translateX(-25px) translateY(0px) scaleY(1); opacity: 0.75; }
+        100% { transform: translateX(25px) translateY(-8px) scaleY(1.08); opacity: 1; }
+      }
+      @keyframes snowFallSlow {
+        0% { transform: translate(0px, -20px); opacity: 0; }
+        10% { opacity: 0.75; }
+        50% { transform: translate(18px, 160px); opacity: 0.85; }
+        90% { opacity: 0.7; }
+        100% { transform: translate(-10px, 340px); opacity: 0; }
+      }
+      @keyframes snowFallMed {
+        0% { transform: translate(0px, -20px); opacity: 0; }
+        10% { opacity: 0.85; }
+        50% { transform: translate(-22px, 160px); opacity: 0.9; }
+        90% { opacity: 0.75; }
+        100% { transform: translate(14px, 340px); opacity: 0; }
+      }
+      @keyframes snowFallFast {
+        0% { transform: translate(0px, -20px); opacity: 0; }
+        10% { opacity: 0.9; }
+        50% { transform: translate(14px, 160px); opacity: 0.95; }
+        90% { opacity: 0.8; }
+        100% { transform: translate(-16px, 340px); opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .aurora,
+        .flake-slow,
+        .flake-med,
+        .flake-fast {
+          animation: none !important;
+          transform: none !important;
+        }
+        .flake-slow,
+        .flake-med,
+        .flake-fast {
+          opacity: 0.65;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#skyGrad)" />
+
+    <!-- Subtle stars -->
+    <g fill="#E0F2FE" opacity="0.65">
+      <circle cx="95" cy="48" r="1.3" />
+      <circle cx="190" cy="82" r="1" />
+      <circle cx="310" cy="36" r="1.5" />
+      <circle cx="460" cy="64" r="1.1" />
+      <circle cx="620" cy="34" r="1.3" />
+      <circle cx="775" cy="58" r="1" />
+      <circle cx="885" cy="42" r="1.4" />
+      <circle cx="1115" cy="54" r="1.2" />
+    </g>
+
+    <!-- Aurora ribbon -->
+    <path class="aurora" d="M 80 120 Q 320 40 560 95 T 1080 75 L 1140 135 Q 840 120 580 150 T 120 175 Z" fill="url(#auroraGrad)" />
+
+    <!-- Moon & halo -->
+    <circle cx="1010" cy="86" r="78" fill="url(#moonGlow)" />
+    <circle cx="1010" cy="86" r="24" fill="#F0F9FF" opacity="0.95" />
+
+    <!-- Distant mountain range -->
+    <path d="M 0 265 L 110 175 L 220 235 L 360 155 L 510 245 L 650 170 L 800 235 L 950 160 L 1100 225 L 1200 185 L 1200 320 L 0 320 Z" fill="url(#mtnBack)" />
+
+    <!-- Mid mountain range with snow caps -->
+    <path d="M 0 285 L 155 198 L 295 268 L 445 182 L 605 270 L 760 192 L 910 265 L 1065 188 L 1200 250 L 1200 320 L 0 320 Z" fill="url(#mtnMid)" />
+    <path d="M 155 198 L 195 220 L 172 225 L 155 215 L 136 226 L 118 220 Z" fill="#E0F2FE" opacity="0.7" />
+    <path d="M 445 182 L 492 210 L 468 214 L 445 202 L 420 216 L 402 208 Z" fill="#E0F2FE" opacity="0.75" />
+    <path d="M 760 192 L 804 218 L 780 222 L 760 212 L 738 224 L 720 216 Z" fill="#E0F2FE" opacity="0.7" />
+    <path d="M 1065 188 L 1108 214 L 1086 218 L 1065 206 L 1044 219 L 1026 212 Z" fill="#E0F2FE" opacity="0.75" />
+
+    <!-- Snowy foreground ridge -->
+    <path d="M 0 282 Q 210 256 420 278 T 840 274 T 1200 280 L 1200 320 L 0 320 Z" fill="url(#mtnFront)" />
+    <path d="M 0 296 Q 280 278 580 294 T 1200 290 L 1200 320 L 0 320 Z" fill="#F0F9FF" opacity="0.88" />
+
+    <!-- Center Typography -->
+    <text x="600" y="128" text-anchor="middle" class="title">Harshit Chaturvedi</text>
+    <text x="600" y="168" text-anchor="middle" class="subtitle">DATA SCIENCE  |  FULL-STACK  |  GENAI</text>
+
+    <!-- Falling Snowflakes (CSS keyframed) -->
+    <g fill="#FFFFFF">
+      <circle class="flake-slow d1" cx="75" cy="24" r="2.2" />
+      <circle class="flake-med d3" cx="145" cy="40" r="3.1" />
+      <circle class="flake-fast d2" cx="225" cy="18" r="1.8" />
+      <circle class="flake-slow d5" cx="305" cy="52" r="2.8" />
+      <circle class="flake-med d1" cx="390" cy="28" r="2.0" />
+      <circle class="flake-fast d4" cx="475" cy="44" r="3.4" />
+      <circle class="flake-slow d2" cx="555" cy="20" r="1.9" />
+      <circle class="flake-med d6" cx="645" cy="48" r="2.6" />
+      <circle class="flake-fast d3" cx="730" cy="30" r="3.0" />
+      <circle class="flake-slow d4" cx="815" cy="54" r="2.2" />
+      <circle class="flake-med d2" cx="905" cy="22" r="3.3" />
+      <circle class="flake-fast d5" cx="985" cy="46" r="1.8" />
+      <circle class="flake-slow d6" cx="1075" cy="32" r="2.7" />
+      <circle class="flake-med d4" cx="1150" cy="42" r="2.3" />
+      <circle class="flake-fast d1" cx="115" cy="95" r="2.5" />
+      <circle class="flake-slow d3" cx="265" cy="110" r="1.7" />
+      <circle class="flake-med d5" cx="435" cy="105" r="2.4" />
+      <circle class="flake-fast d6" cx="695" cy="98" r="2.1" />
+      <circle class="flake-slow d1" cx="860" cy="115" r="2.9" />
+      <circle class="flake-med d3" cx="1030" cy="102" r="2.0" />
+    </g>
+  </g>
+</svg>

@@ -1,46 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:7C3AED&height=190&section=header&text=Harshit%20Chaturvedi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20Data%20Science%20%26%20Applications%20(IIT%20Madras)%20%E2%80%A2%20BSc%20Mathematics&descAlignY=60&descSize=15" width="100%" alt="Harshit Chaturvedi Header" />
+<img src="./assets/winter-header.svg" width="100%" alt="Harshit Chaturvedi — Data Science | Full-Stack | GenAI (animated winter mountain header)" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=680&lines=Building+AI+Agents%2C+RAG+Pipelines+%26+Full-Stack+Apps;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangChain+%E2%80%A2+Vue.js+%E2%80%A2+Node.js;Seeking+Full-Stack+%2F+ML+%2F+GenAI+Internships+(Remote+%2F+Bangalore)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI+Agents%2C+RAG+Pipelines+%26+Full-Stack+Apps;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangChain+%E2%80%A2+Vue.js+%E2%80%A2+Node.js;Seeking+Full-Stack+%2F+ML+%2F+GenAI+Internships+(Remote+%2F+Bangalore)" alt="Harshit Chaturvedi — Building AI Agents, RAG Pipelines, and Full-Stack Apps" />
 </a>
 
 </div>
 
 ---
 
-### About Me
+### ❄️ About Me
 
 - **Education:** BS in Data Science and Applications at **IIT Madras** (since 2023), plus a **BSc in Mathematics**.
 - **Looking for:** **Full-Stack / ML / GenAI internships** — **Remote** or **Bangalore**.
+- **Winter Build Log:** Wrapping up the year shipping LangGraph/FastMCP agent guardrails, full-stack TypeScript platforms, and reproducible data pipelines.
 - **Core Stack:** `Python` `Java` `SQL` `JavaScript` `Flask` `Vue.js` `Node.js` `FastAPI` `LangChain` `RAG` `Chroma` `NumPy` `Pandas` `scikit-learn`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,vue,nodejs,postgres,sqlite,git&perline=10" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,vue,nodejs,postgres,sqlite,git&perline=10" alt="Core Tech Stack Icons" />
 </div>
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-7C3AED?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0F294A?style=flat-square&logo=python&logoColor=7DD3FC)
+![Java](https://img.shields.io/badge/Java-1E3A5F?style=flat-square&logo=openjdk&logoColor=BAE6FD)
+![SQL](https://img.shields.io/badge/SQL-0369A1?style=flat-square&logo=postgresql&logoColor=E0F2FE)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F294A?style=flat-square&logo=javascript&logoColor=7DD3FC)
+![FastAPI](https://img.shields.io/badge/FastAPI-0284C7?style=flat-square&logo=fastapi&logoColor=F0F9FF)
+![Flask](https://img.shields.io/badge/Flask-1E3A5F?style=flat-square&logo=flask&logoColor=E0F2FE)
+![Vue.js](https://img.shields.io/badge/Vue.js-0369A1?style=flat-square&logo=vuedotjs&logoColor=E0F2FE)
+![Node.js](https://img.shields.io/badge/Node.js-0F294A?style=flat-square&logo=nodedotjs&logoColor=7DD3FC)
+![LangChain](https://img.shields.io/badge/LangChain-1E3A5F?style=flat-square&logo=langchain&logoColor=BAE6FD)
+![Chroma](https://img.shields.io/badge/Chroma-0284C7?style=flat-square&logoColor=F0F9FF)
+![NumPy](https://img.shields.io/badge/NumPy-0F294A?style=flat-square&logo=numpy&logoColor=7DD3FC)
+![Pandas](https://img.shields.io/badge/Pandas-1E3A5F?style=flat-square&logo=pandas&logoColor=BAE6FD)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0369A1?style=flat-square&logo=scikitlearn&logoColor=E0F2FE)
 
 </div>
 
 ---
 
-### What I'm Working On
+### ❄️ What I'm Working On
 
 Based on recent commits across my repositories:
 
@@ -51,7 +52,7 @@ Based on recent commits across my repositories:
 
 ---
 
-### Projects
+### ❄️ Projects
 
 #### AI Agents & RAG Systems
 
@@ -89,7 +90,7 @@ Based on recent commits across my repositories:
 
 ---
 
-### How I Build
+### ❄️ How I Build
 
 - **Testing & Verification:** Automated test suites where critical — `pytest` in `hr-it-helpdesk-agent`, `campaign-amplifier`, and `Energy-Consumption-Analytics`; `jest` in `campaign-amplifier`; `tsx --test` in `solace-ai`.
 - **Static Checks & Linting:** `ruff` (`hr-it-helpdesk-agent`), `oxlint` + `tsc` (`practo`), and `tsc` + `eslint` (`JobFit_AI`, `solace-ai`).
@@ -99,6 +100,10 @@ Based on recent commits across my repositories:
 
 <div align="center">
 
+*Season's greetings — happy building!* ❄️
+
 *Profile source: [Harshit-Chaturvedi](https://github.com/Harshit-Chaturvedi/Harshit-Chaturvedi)*
+
+<img src="./assets/winter-footer.svg" width="100%" alt="Snowy winter footer with gently falling snowflakes" />
 
 </div>
