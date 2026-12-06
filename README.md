@@ -1,152 +1,104 @@
 <div align="center">
 
-  # Hi there, I'm Harshit Chaturvedi 👋
-  ### Data Science & AI Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:7C3AED&height=190&section=header&text=Harshit%20Chaturvedi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20Data%20Science%20%26%20Applications%20(IIT%20Madras)%20%E2%80%A2%20BSc%20Mathematics&descAlignY=60&descSize=15" width="100%" alt="Harshit Chaturvedi Header" />
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3000&pause=1000&color=7C5CFC&center=true&vCenter=true&width=650&lines=Building+GenAI%2C+RAG+Systems+%26+Full-Stack+Apps;Machine+Learning+%26+Predictive+Analytics+Developer;Python+%7C+FastAPI+%7C+Vue.js+%7C+LangChain+%7C+ChromaDB)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=680&lines=Building+AI+Agents%2C+RAG+Pipelines+%26+Full-Stack+Apps;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangChain+%E2%80%A2+Vue.js+%E2%80%A2+Node.js;Seeking+Full-Stack+%2F+ML+%2F+GenAI+Internships+(Remote+%2F+Bangalore)" alt="Typing SVG" />
+</a>
 
+</div>
+
+---
+
+### About Me
+
+- **Education:** BS in Data Science and Applications at **IIT Madras** (since 2023), plus a **BSc in Mathematics**.
+- **Looking for:** **Full-Stack / ML / GenAI internships** — **Remote** or **Bangalore**.
+- **Core Stack:** `Python` `Java` `SQL` `JavaScript` `Flask` `Vue.js` `Node.js` `FastAPI` `LangChain` `RAG` `Chroma` `NumPy` `Pandas` `scikit-learn`
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,vue,nodejs,postgres,sqlite,git&perline=10" alt="Tech Stack Icons" />
+</div>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-7C3AED?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 </div>
 
 ---
 
-### 🚀 About Me
+### What I'm Working On
 
-Motivated and detail-oriented developer experienced in building full-stack applications, machine learning models, and GenAI/RAG architectures.
+Based on recent commits across my repositories:
 
-- 🔬 **Focus Areas:** GenAI & LLM Systems, Machine Learning Pipelines, Vector Databases, Full-Stack Web Development
-- 💡 **Passionate about:** Solving real-world problems using data-driven approaches and building efficient software solutions.
-- ⚡ **Fun Fact:** I once automated a task just to avoid doing it twice! 😄
-
----
-
-### 💻 Technical Skills
-
-<div align="center">
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Languages** | `Python` `Java` `SQL` `JavaScript` `HTML/CSS` |
-| **GenAI / LLM** | `LangChain` `RAG (Retrieval-Augmented Generation)` `ChromaDB` `Prompt Engineering` `Ragas` |
-| **Frameworks** | `FastAPI` `Flask` `Vue.js` `Node.js` `Bootstrap` |
-| **ML & Libraries** | `NumPy` `Pandas` `Matplotlib` `Seaborn` `Scikit-learn` `LightGBM` `XGBoost` |
-| **Backend & Async** | `SQLite` `Redis` `Celery` `REST APIs` |
-| **Developer Tools** | `Git` `GitHub` `Docker` `VS Code` `Google Colab` `Jupyter Notebook` |
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,java,fastapi,flask,vue,nodejs,bootstrap,postgres,sqlite,redis,git,docker,vscode,html,css&perline=8" />
-</div>
+- **[hr-it-helpdesk-agent](https://github.com/Harshit-Chaturvedi/hr-it-helpdesk-agent)** — Polished architecture docs and completed an audit pass adding server-side RBAC, session-bound FastMCP database tools, and adversarial guardrails tests.
+- **[practo](https://github.com/Harshit-Chaturvedi/practo)** — Refined documentation and Mermaid architecture diagrams for the React 19 + TypeScript animal-care discovery platform and 7-slide content engine.
+- **[solace-ai](https://github.com/Harshit-Chaturvedi/solace-ai)** — Built out demo seeding, onboarding chat flows, and insights on an Expo + Express/MongoDB app inside a phase-gated verification harness.
+- **[JobFit_AI](https://github.com/Harshit-Chaturvedi/JobFit_AI)** — Improved responsive UI, matching speed, and Gemini model integration for semantic resume-to-JD analysis.
 
 ---
 
-### 📌 Featured Projects
+### Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧠 <a href="https://github.com/Harshit-Chaturvedi/cortex">Cortex — Contextual GenAI Q&A Assistant</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/ChromaDB-7C5CFC?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      </p>
-      <ul>
-        <li>Built a <b>Retrieval-Augmented Generation (RAG)</b> assistant that ingests documents and answers natural-language queries with grounded, cited responses.</li>
-        <li>Implemented document chunking, embedding generation, and semantic search using <b>LangChain</b> and <b>ChromaDB</b>.</li>
-        <li>Evaluated retrieval quality using <b>Ragas</b> to optimize pipeline precision.</li>
-        <li>Containerized REST APIs with <b>Docker</b> and built a modern dark-themed interactive UI.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ <a href="https://github.com/Harshit-Chaturvedi">System Threat Forecaster (Kaggle)</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/LightGBM-28A745?style=flat-square"/>
-        <img src="https://img.shields.io/badge/XGBoost-111111?style=flat-square"/>
-      </p>
-      <ul>
-        <li>Developed an end-to-end ML pipeline to predict malware infection probability using Microsoft's antivirus telemetry dataset.</li>
-        <li>Performed high-dimensional feature engineering, missing value imputation, and categorical encoding.</li>
-        <li>Trained and benchmarked <b>LightGBM</b>, <b>XGBoost</b>, Random Forest, and Gradient Boosting models with hyperparameter optimization.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏠 <a href="https://github.com/Harshit-Chaturvedi">Household Services Application</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/>
-      </p>
-      <ul>
-        <li>Developed a full-stack household services platform with role-based dashboards for customers, service professionals, and admins.</li>
-        <li>Implemented service booking, request tracking, provider management, and secure authentication workflows.</li>
-        <li>Automated reminders and scheduled background tasks using <b>Redis</b> & <b>Celery</b>.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📈 <a href="https://github.com/Harshit-Chaturvedi">Seasonal Demand & Inventory Forecasting</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linear__Regression-007ACC?style=flat-square"/>
-      </p>
-      <ul>
-        <li>Analyzed historical sales data for an ice-cream distributor to identify seasonal demand patterns and inventory bottlenecks.</li>
-        <li>Developed a Linear Regression model for demand forecasting based on historical sales trends.</li>
-        <li>Proposed inventory optimization strategies to reduce stockouts, overstocking, and product wastage.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### AI Agents & RAG Systems
+
+| Project | What It Does | Stack |
+|---|---|---|
+| **[hr-it-helpdesk-agent](https://github.com/Harshit-Chaturvedi/hr-it-helpdesk-agent)** | Cited HR/IT policy RAG assistant with session-bound FastMCP database tools, RBAC, prompt-injection blocking, and PII redaction. | `Python` `LangGraph` `LangChain` `FastMCP` `ChromaDB` `PostgreSQL` |
+| **[srvcable-research-agent](https://github.com/Harshit-Chaturvedi/srvcable-research-agent)** | Multi-pass CLI equity research agent that wraps untrusted NSE document packs in XML boundaries to generate one-page briefs. | `Python` `OpenAI SDK` `Gemini / Groq` |
+| **[cortex](https://github.com/Harshit-Chaturvedi/cortex)** | Document Q&A assistant using local ONNX `fastembed` embeddings, ChromaDB vector search, and a 4-provider LLM fallback chain. | `Python` `FastAPI` `LangChain` `ChromaDB` `fastembed` `Docker` |
+| **[pear-media-tool](https://github.com/Harshit-Chaturvedi/pear-media-tool)** | Dark-mode SPA and Express proxy for parallel prompt enhancement and AI image generation. | `JavaScript` `Node.js` `Express` |
+
+#### Full-Stack Web & Mobile Apps
+
+| Project | What It Does | Stack |
+|---|---|---|
+| **[campaign-amplifier](https://github.com/Harshit-Chaturvedi/campaign-amplifier)** | Community-funded ad amplification platform with an Expo mobile client, FastAPI REST API, and E2E/pytest suites. | `TypeScript` `React Native` `Expo` `FastAPI` `PostgreSQL` `SQLAlchemy` |
+| **[JobFit_AI](https://github.com/Harshit-Chaturvedi/JobFit_AI)** | Semantic resume-to-JD matcher comparing up to 4 roles at once with skill-gap analysis and learning roadmaps. | `TypeScript` `Next.js` `Express` `PostgreSQL` `pgvector` `Gemini` |
+| **[PrepAIr](https://github.com/Harshit-Chaturvedi/PrepAIr)** | Voice-enabled AI mock interview platform and ATS-focused resume rewriter with PDF/DOCX export. | `JavaScript` `Next.js` `React` `Puppeteer` `pdf-parse` |
+| **[solace-ai](https://github.com/Harshit-Chaturvedi/solace-ai)** | Mobile companion app and Express/MongoDB API developed under a phase-gated `scripts/check.sh` verification harness. | `TypeScript` `Expo` `React Native` `Express` `MongoDB` `Zod` |
+| **[practo](https://github.com/Harshit-Chaturvedi/practo)** | Animal-care discovery directory with an interactive Mumbai SVG pin map, course landing page, and 7-slide PNG/PDF generator. | `TypeScript` `React 19` `Vite` `Tailwind CSS` `jsPDF` |
+| **[chittor4wheels](https://github.com/Harshit-Chaturvedi/chittor4wheels)** | Used-car buying and selling web app migrated from `localStorage` to Firebase Firestore and Firebase Auth. | `HTML` `CSS` `JavaScript` `Firebase` |
+| **[LIVE-POLLING-SYSTEM](https://github.com/Harshit-Chaturvedi/LIVE-POLLING-SYSTEM)** | Real-time live polling app syncing poll creation and vote updates across clients over WebSockets. | `JavaScript` `React` `Express` `Socket.IO` |
+
+#### Services Platforms (V1 → V2)
+
+| Project | What It Does | Stack |
+|---|---|---|
+| **[Household-Services-V2](https://github.com/Harshit-Chaturvedi/Household-Services-V2)** | Role-based services marketplace (Admin, Customer, Professional) with Redis caching, Celery reminders, and CSV exports. | `Python` `Flask` `Vue.js` `SQLite` `Redis` `Celery` |
+| **[Household-Service-V1](https://github.com/Harshit-Chaturvedi/Household-Service-V1)** | Monolithic 3-role household services platform with server-rendered Jinja2 templates and Matplotlib admin charts. | `Python` `Flask` `Jinja2` `SQLite` `Bootstrap` |
+
+#### Data Science & Analytics
+
+| Project | What It Does | Stack |
+|---|---|---|
+| **[Energy-Consumption-Analytics](https://github.com/Harshit-Chaturvedi/Energy-Consumption-Analytics)** | Reproducible data-quality checks, hourly electricity benchmarking (BDG2 dataset), and an interactive Streamlit dashboard. | `Python` `Pandas` `NumPy` `Matplotlib` `Streamlit` `Jupyter` |
 
 ---
 
-### 📜 Certifications & Workshops
+### How I Build
 
-- 🏆 **TCS GenAI Powered Data Analytics Job Simulation** — *Forage*
-- ⚙️ **Mathematical Foundations for Machine Learning** — *Workshop*
-- 📊 **Implementing Machine Learning Techniques using NumPy** — *Workshop*
-
----
-
-### 📊 GitHub Contributions
-
-<div align="center">
-  <br/>
-  <a href="https://github.com/Harshit-Chaturvedi">
-    <img src="https://ghchart.rshah.org/7C5CFC/Harshit-Chaturvedi" alt="Harshit's GitHub Contributions Chart" width="100%" />
-  </a>
-</div>
+- **Testing & Verification:** Automated test suites where critical — `pytest` in `hr-it-helpdesk-agent`, `campaign-amplifier`, and `Energy-Consumption-Analytics`; `jest` in `campaign-amplifier`; `tsx --test` in `solace-ai`.
+- **Static Checks & Linting:** `ruff` (`hr-it-helpdesk-agent`), `oxlint` + `tsc` (`practo`), and `tsc` + `eslint` (`JobFit_AI`, `solace-ai`).
+- **AI Safety & Isolation:** Session-bound tool parameters and PII redaction (`hr-it-helpdesk-agent`), XML-delimited untrusted document isolation (`srvcable-research-agent`), and phase-gated verification scripts (`solace-ai`).
 
 ---
 
-### 🌐 Connect with Me
-
 <div align="center">
-  <a href="https://linkedin.com/in/harshit-chaturvedi-iitm" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:harshit091102@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Harshit-Chaturvedi" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
 
-<br/>
+*Profile source: [Harshit-Chaturvedi](https://github.com/Harshit-Chaturvedi/Harshit-Chaturvedi)*
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshit-Chaturvedi&style=flat-square&color=7C5CFC" alt="Profile Views" />
 </div>
